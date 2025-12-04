@@ -1,0 +1,2 @@
+# mcserver
+Server for minecraft
